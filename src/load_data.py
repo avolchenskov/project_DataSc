@@ -34,4 +34,4 @@ def avg_tools_per_site(data):
             total_sites += row["sites_count"]
             total_tools += row["tools_count"]
 
-    return sum(res) / len(res)
+    return sum(total_sites) / len(totsl_sites)
