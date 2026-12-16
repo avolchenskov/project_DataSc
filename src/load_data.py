@@ -14,9 +14,7 @@ def load_csv(fname):
                     "excavations_count": int(row["excavations_count"]),
                     "sites_count": int(row["sites_count"]),
                     "skeletons_count": int(row["skeletons_count"]),
-                    "non_sapiens_share_pct": float(
-                        row["non_sapiens_share_pct"]
-                    ),
+                    "non_sapiens_share_pct": float(row["non_sapiens_share_pct"] ),
                     "stone_tools_count": int(row["stone_tools_count"]),
                 }
             )
